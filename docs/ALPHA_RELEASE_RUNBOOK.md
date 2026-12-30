@@ -26,7 +26,7 @@ The Circuit Studio product owner reviews this once each business day:
 
 - Provider calls, units, reported cost, and degraded-analysis rate from the ops endpoint.
 - New feedback and cohort activation from the validation endpoint.
-- Support messages at `support@circuitstudio.ai`.
+- Support messages at `contact@circuitstudio.ca`.
 - Any incorrect citation, directive financial language, or privacy concern immediately.
 
 Pause new signups and investigate when the 24-hour degraded-analysis rate is above

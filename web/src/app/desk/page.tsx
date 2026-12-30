@@ -854,7 +854,7 @@ export default function HomePage() {
       <footer className={styles.footer}>
         <strong>Built by Circuit Studio AI.</strong>
         <span>Educational decision-support only. Not personalized financial advice.</span>
-        <a href="https://circuitstudio.ai">Work with us</a>
+        <a href="https://circuitstudio.ca">Work with us</a>
       </footer>
     </main>
   )
