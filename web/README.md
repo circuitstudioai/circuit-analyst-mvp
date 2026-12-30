@@ -134,7 +134,7 @@ GET /api/admin/ops?hours=24
 During the alpha, review that endpoint and `/api/admin/validation?cohort=alpha-2026-09`
 once each business day. Treat any provider authentication failure, error rate over
 20%, or unexpected cost increase as a release incident. The daily review owner is
-the Circuit Studio product owner; user-facing issues go to support@circuitstudio.ai.
+the Circuit Studio product owner; user-facing issues go to contact@circuitstudio.ca.
 
 ## Two-week beta validation layer
 

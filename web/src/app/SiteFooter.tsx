@@ -9,7 +9,7 @@ export function SiteFooter() {
     <nav aria-label="Legal and support">
       <Link href="/privacy">Privacy</Link>
       <Link href="/terms">Terms</Link>
-      <a href="mailto:support@circuitstudio.ai">Support</a>
+      <a href="mailto:contact@circuitstudio.ca">Support</a>
     </nav>
   </footer>
 }
